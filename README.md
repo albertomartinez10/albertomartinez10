@@ -3,6 +3,7 @@
 <p>
   <a href="https://traingenio.ai"><img src="https://img.shields.io/badge/Traingenio-traingenio.ai-2E7D32?style=flat-square" alt="Traingenio"></a>
   <a href="https://www.picgenio.ai"><img src="https://img.shields.io/badge/Picgenio-picgenio.ai-F4511E?style=flat-square" alt="Picgenio"></a>
+  <a href="https://www.linkedin.com/in/alberto-mart%C3%ADnez-berlanga-4526a82b0/"><img src="https://img.shields.io/badge/LinkedIn-Alberto_Mart%C3%ADnez_Berlanga-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <img src="https://img.shields.io/badge/based_in-Barcelona-334155?style=flat-square" alt="Based in Barcelona">
 </p>
 
