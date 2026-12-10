@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-label="Datagenio turns PDF price lists, Excel files and supplier websites into structured product data. More than 100,000 products extracted for a single distributor; 2,382 of 2,384 prices matched when a full catalogue was re-extracted from scratch; 100% of the 6,600+ product codes of one catalogue captured on the first run.">
+  <defs>
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop offset="0" stop-color="#4F46E5"/>
+      <stop offset="1" stop-color="#0EA5E9"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+      .flow { stroke-dasharray: 6 8; animation: dash 1.2s linear infinite; }
+      @keyframes dash { to { stroke-dashoffset: -14; } }
+      @media (prefers-reduced-motion: reduce) { .flow { animation: none; } }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="1199" height="519" rx="18" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="1" y="1" width="1198" height="5" rx="2" fill="url(#accent)"/>
+
+  <text class="sans" x="48" y="62" font-size="16" font-weight="700" fill="#4F46E5" letter-spacing="2.5">DATAGENIO</text>
+  <text class="sans" x="48" y="104" font-size="32" font-weight="700" fill="#0F172A">From supplier catalogues to structured product data</text>
+
+  <!-- Inputs -->
+  <g class="sans">
+    <rect x="48" y="140" width="280" height="50" rx="10" fill="#FEF2F2" stroke="#FECACA"/>
+    <rect x="62" y="152" width="48" height="26" rx="6" fill="#EF4444"/><text x="86" y="170" font-size="13" font-weight="700" fill="#FFF" text-anchor="middle">PDF</text>
+    <text x="124" y="172" font-size="19" fill="#334155">PDF price lists</text>
+
+    <rect x="48" y="202" width="280" height="50" rx="10" fill="#F0FDF4" stroke="#BBF7D0"/>
+    <rect x="62" y="214" width="48" height="26" rx="6" fill="#16A34A"/><text x="86" y="232" font-size="13" font-weight="700" fill="#FFF" text-anchor="middle">XLSX</text>
+    <text x="124" y="234" font-size="19" fill="#334155">Excel files</text>
+
+    <rect x="48" y="264" width="280" height="50" rx="10" fill="#F0F9FF" stroke="#BAE6FD"/>
+    <rect x="62" y="276" width="48" height="26" rx="6" fill="#0EA5E9"/><text x="86" y="294" font-size="13" font-weight="700" fill="#FFF" text-anchor="middle">WEB</text>
+    <text x="124" y="296" font-size="19" fill="#334155">Supplier websites</text>
+  </g>
+
+  <g fill="none" stroke="#94A3B8" stroke-width="2.5">
+    <path class="flow" d="M328 165 C 375 165, 375 227, 414 227"/>
+    <path class="flow" d="M328 227 L 414 227"/>
+    <path class="flow" d="M328 289 C 375 289, 375 227, 414 227"/>
+    <path class="flow" d="M650 227 L 726 227"/>
+  </g>
+
+  <!-- Engine -->
+  <rect x="414" y="166" width="236" height="122" rx="14" fill="#0F172A"/>
+  <text class="sans" x="532" y="222" font-size="26" font-weight="700" fill="#FFFFFF" text-anchor="middle">Datagenio</text>
+  <text class="sans" x="532" y="252" font-size="17" fill="#94A3B8" text-anchor="middle">AI extraction engine</text>
+  <path d="M718 219 L 728 227 L 718 235" fill="none" stroke="#94A3B8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Output -->
+  <g class="sans">
+    <rect x="740" y="140" width="412" height="174" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <rect x="740" y="140" width="412" height="40" rx="12" fill="#EEF2FF"/>
+    <rect x="740" y="166" width="412" height="14" fill="#EEF2FF"/>
+    <g font-size="14" font-weight="700" fill="#4338CA">
+      <text x="754" y="166">Reference</text><text x="844" y="166">Product</text><text x="950" y="166">Price</text><text x="1006" y="166">Attributes</text><text x="1092" y="166">Image</text>
+    </g>
+    <g fill="#E2E8F0">
+      <rect x="754" y="198" width="72" height="11" rx="5.5"/><rect x="844" y="198" width="92" height="11" rx="5.5"/><rect x="950" y="198" width="42" height="11" rx="5.5" fill="#C7D2FE"/><rect x="1006" y="198" width="72" height="11" rx="5.5"/><rect x="1096" y="191" width="26" height="26" rx="6"/>
+      <rect x="754" y="236" width="72" height="11" rx="5.5"/><rect x="844" y="236" width="78" height="11" rx="5.5"/><rect x="950" y="236" width="42" height="11" rx="5.5" fill="#C7D2FE"/><rect x="1006" y="236" width="58" height="11" rx="5.5"/><rect x="1096" y="229" width="26" height="26" rx="6"/>
+      <rect x="754" y="274" width="72" height="11" rx="5.5"/><rect x="844" y="274" width="98" height="11" rx="5.5"/><rect x="950" y="274" width="42" height="11" rx="5.5" fill="#C7D2FE"/><rect x="1006" y="274" width="66" height="11" rx="5.5"/><rect x="1096" y="267" width="26" height="26" rx="6"/>
+    </g>
+  </g>
+
+  <!-- Results -->
+  <g class="sans">
+    <rect x="48" y="346" width="356" height="136" rx="12" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <text x="72" y="400" font-size="42" font-weight="700" fill="#0F172A">100,000+</text>
+    <text x="72" y="434" font-size="18" fill="#475569">products extracted for</text>
+    <text x="72" y="458" font-size="18" fill="#475569">a single distributor</text>
+
+    <rect x="422" y="346" width="356" height="136" rx="12" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <text x="446" y="400" font-size="42" font-weight="700" fill="#0F172A">2,382 / 2,384</text>
+    <text x="446" y="434" font-size="18" fill="#475569">prices matched re-extracting</text>
+    <text x="446" y="458" font-size="18" fill="#475569">a full catalogue from scratch</text>
+
+    <rect x="796" y="346" width="356" height="136" rx="12" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <text x="820" y="400" font-size="42" font-weight="700" fill="#0F172A">100%</text>
+    <text x="820" y="434" font-size="18" fill="#475569">of 6,600+ product codes</text>
+    <text x="820" y="458" font-size="18" fill="#475569">captured on the first run</text>
+  </g>
+</svg>
