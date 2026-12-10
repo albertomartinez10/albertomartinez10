@@ -6,9 +6,9 @@
   <img src="https://img.shields.io/badge/based_in-Barcelona-334155?style=flat-square" alt="Based in Barcelona">
 </p>
 
-I'm a software engineer at **The Etailers**, where I build AI products end to end: from the first idea and the data model to production, releases and the numbers after launch. I run product and releases for our AI SaaS platforms and write much of the code behind them.
+I'm a software engineer at **The Etailers**, where I build AI products end to end: from the first idea and the data model to production, releases and the numbers after launch. I run product and releases for our AI SaaS platforms, and I take on complete client projects on my own, from the first meeting to production and support.
 
-- **What I build:** catalogue data extraction, AI-generated training and AI product imagery.
+- **What I build:** catalogue data extraction, AI-generated training, AI product imagery and custom AI tools for B2B companies.
 - **How I ship:** two-week sprints, a release report every week, and nothing goes to production without being tested in a real browser with real cases.
 - **What I care about:** measuring before changing things, progress you can trust while you wait, and no surprises in what a feature costs.
 
@@ -20,22 +20,31 @@ I'm a software engineer at **The Etailers**, where I build AI products end to en
 
 An AI engine that reads supplier catalogues and returns everything they contain as clean product data: references, prices, attributes and images. It runs in production for B2B clients in different industries, with an operations dashboard for status, data quality, cost and alerts. I lead its design and development.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://traingenio.ai"><img src="assets/traingenio.jpg" alt="Traingenio website: one format for every audience"></a>
-      <h3><a href="https://traingenio.ai">Traingenio</a></h3>
-      <p>Turns a company's documentation into complete training: avatar videos, animated clips, podcasts, presentations, quizzes, a built-in LMS and an assistant that answers from the company's own documents.</p>
-      <p><b>My role:</b> product and releases. Roadmap, sprints, acceptance testing and the weekly release report.</p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://www.picgenio.ai"><img src="assets/picgenio.jpg" alt="Picgenio website: images that bring your product to life"></a>
-      <h3><a href="https://www.picgenio.ai">Picgenio</a></h3>
-      <p>AI generation and editing of product images and video for e-commerce, with a public API.</p>
-      <p><b>My role:</b> new AI image-editing features and the business analytics dashboard shared by both platforms.</p>
-    </td>
-  </tr>
-</table>
+### Traingenio
+
+<a href="https://traingenio.ai"><img src="assets/traingenio.jpg" alt="Traingenio: documents, slides, videos and audio go in; nine training formats come out. Real examples: animated clip, presentation, infographic, interactive quiz, voice role play and battlecard." width="100%"></a>
+
+A SaaS platform that turns a company's documentation into complete training in minutes: nine formats from the same content, on brand and in several languages, plus an LMS to assign training to each team and an assistant that answers from the company's own documents.
+
+**My role:** product and releases. Roadmap, sprints, acceptance testing and the weekly release report.
+
+### Picgenio
+
+<a href="https://www.picgenio.ai"><img src="assets/picgenio.jpg" alt="Picgenio: one ordinary photo of a bottle becomes professional scenes in an office, a gym, outdoors and a library, with the product unchanged." width="100%"></a>
+
+AI generation and editing of product images and video for e-commerce. An ordinary product photo becomes professional scenes while the product stays exactly as it is, one image at a time or for a whole catalogue, with a public API.
+
+**My role:** new AI image-editing features and the business analytics dashboard shared by both platforms.
+
+## Client projects I run end to end
+
+Besides the products, I lead complete client projects on my own: scoping with the client, architecture, development, deployment and support.
+
+- **AI quoting platform** for a B2B distributor: quotes dictated by voice, prices and discounts synced every day from the client's ERP, and a PDF ready to send.
+- **Product databases** for distributors and purchasing groups, filled from their suppliers' catalogues with Datagenio.
+- **After-sales support assistant** that answers technical questions from the client's product catalogue.
+- **B2B price comparison platform** for producer members, with AI-detected equivalent products and each member seeing only its own data.
+- **Voice AI agent** that follows up sales proposals by phone (pilot).
 
 ## Tech stack
 
